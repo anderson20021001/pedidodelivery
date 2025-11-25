@@ -1,0 +1,8 @@
+{
+  "cliente": "João da Silva",
+  "endereco": "Rua B, 200",
+  "itens": [
+    { "produto": "Pastel", "quantidade": 4 },
+    { "produto": "Suco de Laranja", "quantidade": 1 }
+  ]
+}
